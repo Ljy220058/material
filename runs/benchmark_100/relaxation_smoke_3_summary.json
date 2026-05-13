@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-05-13T07:24:36.436816+00:00",
+  "mode": "short_relaxation_subset",
+  "subset_input": "runs\\benchmark_100\\relaxation_subset_20.jsonl",
+  "subset_count": 20,
+  "limit": 3,
+  "attempted": 3,
+  "success_count": 2,
+  "failure_count": 1,
+  "success_rate": 0.666667,
+  "skipped_due_to_limit": 17,
+  "failure_types": [
+    "relax_not_converged"
+  ],
+  "wall_time_total_s": 10.036632,
+  "wall_time_mean_s": 3.345544,
+  "fmax": 0.1,
+  "max_steps": 20,
+  "relax_cell": false,
+  "optimizer_name": "FIRE",
+  "selection_boundary": "balanced_by_composition; no_cross_composition_energy_ranking",
+  "notes": "Short relaxation sanity check only. Do not claim experimental discovery or cross-composition stability.",
+  "torch_version": "2.6.0+cu124",
+  "cuda_available": true,
+  "cuda_version": "12.4",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "chgnet_version": "0.4.2",
+  "pymatgen_version": "unknown",
+  "ase_version": "3.28.0"
+}

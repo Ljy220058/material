@@ -1,0 +1,5 @@
+record_id,paper_id,material_id,condition_id,reported_formula,prototype,phase_outcome,synthesis_success,stability_context,evidence_strength,needs_pdf_review,curated_status
+REC-DRY-01A,DRY-01,E1,C-highT,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O,rocksalt,single_phase,success,metastable,4,false,include_candidate
+REC-DRY-01B,DRY-01,E1,C-lowT-return,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O,rocksalt,multi_phase,success,metastable,4,false,include_candidate
+REC-DRY-04A,DRY-04,TM-HEO,C-as-prepared,Co0.2Cu0.2Mg0.2Ni0.2Zn0.2O,rocksalt,single_phase,success,metastable,3,false,include_candidate
+REC-DRY-05A,DRY-05,FeO-HEO,C-bottom-up,"(Mg,Mn,Fe,Co,Ni)O",rocksalt,single_phase,success,stable_reported,4,false,include_candidate

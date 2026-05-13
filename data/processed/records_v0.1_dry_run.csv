@@ -1,0 +1,8 @@
+record_id,paper_id,material_id,condition_id,reported_formula,prototype,phase_outcome,synthesis_success,stability_context,evidence_strength,needs_pdf_review,curated_status,negative_control_type
+REC-DRY-01A,DRY-01,E1,C-highT,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O,rocksalt,single_phase,success,metastable,4,false,include_candidate,
+REC-DRY-01B,DRY-01,E1,C-lowT-return,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O,rocksalt,multi_phase,success,metastable,4,false,include_candidate,heo_multiphase_by_condition
+REC-DRY-02A,DRY-02,HEOx-LiNaK,C-air-quench-1000C,"(MgCoNiCuZn)1-x-yGayAxO, A = Li/Na/K",rocksalt,single_phase,success,stable_reported,2,true,keep_processed,
+REC-DRY-03A,DRY-03,TM-HEO-route-test,C-route-dependent,"(Co,Cu,Mg,Ni,Zn)O and (Co,Mg,Ni,Zn)O",rocksalt,unknown,unclear,metastable,1,true,keep_processed,
+REC-DRY-04A,DRY-04,TM-HEO,C-as-prepared,Co0.2Cu0.2Mg0.2Ni0.2Zn0.2O,rocksalt,single_phase,success,metastable,3,false,include_candidate,
+REC-DRY-04B,DRY-04,TM-MEO-minus-Mg-or-Ni,C-four-cation-controls,Four-cation medium-entropy controls without Mg or Ni,rocksalt,multi_phase,failed,not_discussed,3,false,hold_policy_decision,lower_component_control_failed
+REC-DRY-05A,DRY-05,FeO-HEO,C-bottom-up,"(Mg,Mn,Fe,Co,Ni)O",rocksalt,single_phase,success,stable_reported,4,false,include_candidate,

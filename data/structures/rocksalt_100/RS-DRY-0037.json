@@ -1,0 +1,3239 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        8.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        8.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        21.25
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 8.5,
+    "b": 8.5,
+    "c": 21.25,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 1535.3125
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        0.0,
+        0.0,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.4
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        0.0,
+        0.0,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        0.0,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        0.0,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        0.0,
+        4.25,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.2
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        0.0,
+        4.25,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.4
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        0.0,
+        4.25,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        0.0,
+        4.25,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.8
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        0.0,
+        4.25,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        4.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.2
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        0.0,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.4
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        4.25,
+        0.0,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        0.0,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.8
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        4.25,
+        0.0,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        4.25,
+        4.25,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.2
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        4.25,
+        4.25,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        4.25,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        4.25,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.8
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        4.25,
+        4.25,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.1
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        0.0,
+        2.125,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.3
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        0.0,
+        2.125,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.5
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        0.0,
+        2.125,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        2.125,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.9
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        0.0,
+        2.125,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.1
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        0.0,
+        6.375,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.3
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        6.375,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        6.375,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        0.0,
+        6.375,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.9
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        0.0,
+        6.375,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.1
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        4.25,
+        2.125,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.3
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        4.25,
+        2.125,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.5
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        2.125,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        4.25,
+        2.125,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.9
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        2.125,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.1
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        4.25,
+        6.375,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.3
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        4.25,
+        6.375,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.5
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        4.25,
+        6.375,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        4.25,
+        6.375,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.9
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        4.25,
+        6.375,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.1
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        2.125,
+        0.0,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.3
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        2.125,
+        0.0,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        2.125,
+        0.0,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        2.125,
+        0.0,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.9
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        2.125,
+        0.0,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.1
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        2.125,
+        4.25,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.3
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        2.125,
+        4.25,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        2.125,
+        4.25,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        2.125,
+        4.25,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.9
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        2.125,
+        4.25,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.1
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        6.375,
+        0.0,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.3
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        6.375,
+        0.0,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        6.375,
+        0.0,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        6.375,
+        0.0,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.9
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        6.375,
+        0.0,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Zn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.1
+      ],
+      "properties": {},
+      "label": "Zn",
+      "xyz": [
+        6.375,
+        4.25,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.3
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        6.375,
+        4.25,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        6.375,
+        4.25,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        6.375,
+        4.25,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.9
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        6.375,
+        4.25,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.0
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        2.125,
+        2.125,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.2
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        2.125,
+        2.125,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.4
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        2.125,
+        2.125,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        2.125,
+        2.125,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.8
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        2.125,
+        2.125,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.0
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        2.125,
+        6.375,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.2
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        2.125,
+        6.375,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.4
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        2.125,
+        6.375,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        2.125,
+        6.375,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.8
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        2.125,
+        6.375,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.0
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        6.375,
+        2.125,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.2
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        6.375,
+        2.125,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Co",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.4
+      ],
+      "properties": {},
+      "label": "Co",
+      "xyz": [
+        6.375,
+        2.125,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        6.375,
+        2.125,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.8
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        6.375,
+        2.125,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.0
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        6.375,
+        6.375,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        6.375,
+        6.375,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mg",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.4
+      ],
+      "properties": {},
+      "label": "Mg",
+      "xyz": [
+        6.375,
+        6.375,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        6.375,
+        6.375,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Mn",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.8
+      ],
+      "properties": {},
+      "label": "Mn",
+      "xyz": [
+        6.375,
+        6.375,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_1",
+      "xyz": [
+        2.125,
+        2.125,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_2",
+      "xyz": [
+        2.125,
+        2.125,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_3",
+      "xyz": [
+        2.125,
+        2.125,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_4",
+      "xyz": [
+        2.125,
+        2.125,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.25,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_5",
+      "xyz": [
+        2.125,
+        2.125,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_6",
+      "xyz": [
+        2.125,
+        6.375,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_7",
+      "xyz": [
+        2.125,
+        6.375,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_8",
+      "xyz": [
+        2.125,
+        6.375,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_9",
+      "xyz": [
+        2.125,
+        6.375,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.75,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_10",
+      "xyz": [
+        2.125,
+        6.375,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_11",
+      "xyz": [
+        6.375,
+        2.125,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_12",
+      "xyz": [
+        6.375,
+        2.125,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_13",
+      "xyz": [
+        6.375,
+        2.125,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_14",
+      "xyz": [
+        6.375,
+        2.125,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.25,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_15",
+      "xyz": [
+        6.375,
+        2.125,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_16",
+      "xyz": [
+        6.375,
+        6.375,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_17",
+      "xyz": [
+        6.375,
+        6.375,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_18",
+      "xyz": [
+        6.375,
+        6.375,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_19",
+      "xyz": [
+        6.375,
+        6.375,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.75,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_20",
+      "xyz": [
+        6.375,
+        6.375,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_21",
+      "xyz": [
+        2.125,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_22",
+      "xyz": [
+        2.125,
+        0.0,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_23",
+      "xyz": [
+        2.125,
+        0.0,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_24",
+      "xyz": [
+        2.125,
+        0.0,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.0,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_25",
+      "xyz": [
+        2.125,
+        0.0,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_26",
+      "xyz": [
+        2.125,
+        4.25,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_27",
+      "xyz": [
+        2.125,
+        4.25,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_28",
+      "xyz": [
+        2.125,
+        4.25,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_29",
+      "xyz": [
+        2.125,
+        4.25,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.25,
+        0.5,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_30",
+      "xyz": [
+        2.125,
+        4.25,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_31",
+      "xyz": [
+        6.375,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_32",
+      "xyz": [
+        6.375,
+        0.0,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_33",
+      "xyz": [
+        6.375,
+        0.0,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_34",
+      "xyz": [
+        6.375,
+        0.0,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.0,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_35",
+      "xyz": [
+        6.375,
+        0.0,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_36",
+      "xyz": [
+        6.375,
+        4.25,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_37",
+      "xyz": [
+        6.375,
+        4.25,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_38",
+      "xyz": [
+        6.375,
+        4.25,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_39",
+      "xyz": [
+        6.375,
+        4.25,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.75,
+        0.5,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_40",
+      "xyz": [
+        6.375,
+        4.25,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_41",
+      "xyz": [
+        0.0,
+        2.125,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_42",
+      "xyz": [
+        0.0,
+        2.125,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_43",
+      "xyz": [
+        0.0,
+        2.125,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_44",
+      "xyz": [
+        0.0,
+        2.125,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.25,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_45",
+      "xyz": [
+        0.0,
+        2.125,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_46",
+      "xyz": [
+        0.0,
+        6.375,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_47",
+      "xyz": [
+        0.0,
+        6.375,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_48",
+      "xyz": [
+        0.0,
+        6.375,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_49",
+      "xyz": [
+        0.0,
+        6.375,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.75,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_50",
+      "xyz": [
+        0.0,
+        6.375,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_51",
+      "xyz": [
+        4.25,
+        2.125,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_52",
+      "xyz": [
+        4.25,
+        2.125,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_53",
+      "xyz": [
+        4.25,
+        2.125,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_54",
+      "xyz": [
+        4.25,
+        2.125,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.25,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_55",
+      "xyz": [
+        4.25,
+        2.125,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.0
+      ],
+      "properties": {},
+      "label": "O_56",
+      "xyz": [
+        4.25,
+        6.375,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.2
+      ],
+      "properties": {},
+      "label": "O_57",
+      "xyz": [
+        4.25,
+        6.375,
+        4.25
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.4
+      ],
+      "properties": {},
+      "label": "O_58",
+      "xyz": [
+        4.25,
+        6.375,
+        8.5
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.6000000000000001
+      ],
+      "properties": {},
+      "label": "O_59",
+      "xyz": [
+        4.25,
+        6.375,
+        12.750000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.75,
+        0.8
+      ],
+      "properties": {},
+      "label": "O_60",
+      "xyz": [
+        4.25,
+        6.375,
+        17.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_61",
+      "xyz": [
+        0.0,
+        0.0,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_62",
+      "xyz": [
+        0.0,
+        0.0,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_63",
+      "xyz": [
+        0.0,
+        0.0,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_64",
+      "xyz": [
+        0.0,
+        0.0,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_65",
+      "xyz": [
+        0.0,
+        0.0,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_66",
+      "xyz": [
+        0.0,
+        4.25,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_67",
+      "xyz": [
+        0.0,
+        4.25,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_68",
+      "xyz": [
+        0.0,
+        4.25,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_69",
+      "xyz": [
+        0.0,
+        4.25,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_70",
+      "xyz": [
+        0.0,
+        4.25,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_71",
+      "xyz": [
+        4.25,
+        0.0,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_72",
+      "xyz": [
+        4.25,
+        0.0,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_73",
+      "xyz": [
+        4.25,
+        0.0,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_74",
+      "xyz": [
+        4.25,
+        0.0,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_75",
+      "xyz": [
+        4.25,
+        0.0,
+        19.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.1
+      ],
+      "properties": {},
+      "label": "O_76",
+      "xyz": [
+        4.25,
+        4.25,
+        2.125
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.3
+      ],
+      "properties": {},
+      "label": "O_77",
+      "xyz": [
+        4.25,
+        4.25,
+        6.375
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "O_78",
+      "xyz": [
+        4.25,
+        4.25,
+        10.625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.7000000000000001
+      ],
+      "properties": {},
+      "label": "O_79",
+      "xyz": [
+        4.25,
+        4.25,
+        14.875000000000002
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "O",
+          "occu": 1
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.9
+      ],
+      "properties": {},
+      "label": "O_80",
+      "xyz": [
+        4.25,
+        4.25,
+        19.125
+      ]
+    }
+  ]
+}

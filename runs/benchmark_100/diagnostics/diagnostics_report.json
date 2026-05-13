@@ -1,0 +1,20 @@
+{
+  "candidate_count": 100,
+  "success_count": 100,
+  "failure_count": 0,
+  "energy_min": -7.365157127380371,
+  "energy_max": -5.980766773223877,
+  "max_force_max": 1.0022159450584607,
+  "mean_force_max": 0.37095108046257586,
+  "wall_time_total_s": 16.800639,
+  "composition_count": 20,
+  "notes": "Diagnostic plots only. Ranking is restricted to the same composition family.",
+  "figures": [
+    "energy_hist.png",
+    "max_force_hist.png",
+    "mean_force_hist.png",
+    "wall_time_hist.png",
+    "energy_vs_max_force.png",
+    "composition_energy_spread.png"
+  ]
+}

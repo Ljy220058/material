@@ -1,0 +1,67 @@
+schema_version: "0.2"
+scope:
+  material_family: "high-entropy oxides"
+  first_stage_prototype: "rocksalt"
+  record_granularity: "paper-material-synthesis-condition"
+  status: "seed_schema_for_p0_p4"
+
+required_for_curated:
+  - paper.paper_id
+  - paper.doi
+  - paper.title
+  - paper.year
+  - material.material_id
+  - material.reported_formula
+  - material.prototype
+  - labels.phase_outcome
+  - labels.synthesis_success
+  - labels.stability_context
+  - evidence.evidence_id
+  - evidence.evidence_strength_score
+  - evidence.human_verified
+  - review.needs_pdf_review
+  - review.curated_status
+
+controlled_vocabularies:
+  phase_outcome: [single_phase, multi_phase, unknown]
+  synthesis_success: [success, failed, unclear]
+  stability_context: [stable_reported, metastable, not_discussed]
+  prototype: [rocksalt, fluorite, spinel, perovskite, layered, other, unknown]
+  curated_status: [include_candidate, keep_processed, exclude, hold_policy_decision]
+  open_access_status: [open, closed, unknown]
+
+curation_rules:
+  - "needs_pdf_review=true records cannot enter curated."
+  - "EDS mapping alone cannot prove single_phase."
+  - "XRD or Rietveld evidence takes priority over abstract-level author claims."
+  - "Evidence strength 0-2 remains processed-only unless manually adjudicated."
+  - "Four-cation controls require policy review before use as HEO labels."
+
+paper_fields:
+  paper_id: string
+  doi: string
+  title: string
+  year: integer
+  journal: string
+  url: string
+  open_access_status: enum
+  license: string
+
+record_fields:
+  record_id: string
+  paper_id: string
+  material_id: string
+  condition_id: string
+  reported_formula: string
+  prototype: enum
+  condition_notes: string
+  evidence_anchor: string
+  phase_outcome: enum
+  synthesis_success: enum
+  stability_context: enum
+  evidence_strength_score: integer
+  evidence_id: string
+  needs_pdf_review: boolean
+  human_verified: boolean
+  curated_status: enum
+  adjudication_notes: string

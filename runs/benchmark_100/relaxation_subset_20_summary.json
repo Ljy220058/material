@@ -1,0 +1,31 @@
+{
+  "selection_policy": "best_single_point_within_each_composition",
+  "selection_boundary": "balanced_by_composition; no_cross_composition_energy_ranking",
+  "ranked_input_rows": 100,
+  "max_structures": 20,
+  "selected_count": 20,
+  "composition_count": 20,
+  "notes": "Prepared for short CHGNet relaxation only. Selection does not imply experimental synthesizability.",
+  "candidate_ids": [
+    "RS-DRY-0005",
+    "RS-DRY-0007",
+    "RS-DRY-0014",
+    "RS-DRY-0020",
+    "RS-DRY-0023",
+    "RS-DRY-0026",
+    "RS-DRY-0031",
+    "RS-DRY-0037",
+    "RS-DRY-0043",
+    "RS-DRY-0046",
+    "RS-DRY-0051",
+    "RS-DRY-0060",
+    "RS-DRY-0061",
+    "RS-DRY-0067",
+    "RS-DRY-0072",
+    "RS-DRY-0077",
+    "RS-DRY-0082",
+    "RS-DRY-0086",
+    "RS-DRY-0093",
+    "RS-DRY-0097"
+  ]
+}

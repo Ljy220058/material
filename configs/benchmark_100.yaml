@@ -1,0 +1,66 @@
+benchmark:
+  name: "rocksalt_heo_100_structures"
+  stage: "dry_run"
+  target_num_structures: 100
+  random_seed: 20260512
+
+candidate_space:
+  prototype: "rocksalt"
+  anion: "O"
+  cation_sublattice: "single_mixed_cation_site"
+  min_cation_elements: 5
+  mole_fraction_min: 0.05
+  mole_fraction_max: 0.35
+  supercell_atoms_min: 40
+  supercell_atoms_max: 160
+  configurations_per_composition_min: 3
+  configurations_per_composition_max: 5
+  allow_oxygen_vacancy: true
+  allow_mixed_valence: true
+
+chgnet:
+  task_single_point: true
+  task_relaxation_subset: true
+  relaxation_subset_max_structures: 20
+  use_absolute_energy_for_cross_composition_ranking: false
+  rank_within_same_composition_only: true
+
+logging:
+  required_fields:
+    - candidate_id
+    - composition
+    - prototype
+    - supercell_size
+    - configuration_method
+    - random_seed
+    - wall_time_s
+    - gpu_name
+    - cuda_version
+    - chgnet_version
+    - pymatgen_version
+    - ase_version
+    - initial_energy_per_atom
+    - relaxed_energy_per_atom
+    - max_force
+    - mean_force
+    - volume_change_ratio
+    - failure_type
+    - failure_message
+
+failure_types:
+  - atom_too_close
+  - volume_outlier
+  - relax_not_converged
+  - structure_collapsed
+  - coordination_changed
+  - io_error
+  - gpu_oom
+  - unknown_error
+
+go_no_go:
+  single_point_success_rate_min: 0.95
+  relaxation_success_rate_min: 0.80
+  gpu_oom_allowed: 0
+  require_failure_type_for_all_failures: true
+  require_version_logging: true
+  require_seed_logging: true

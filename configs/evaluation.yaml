@@ -1,0 +1,65 @@
+version: "0.1"
+scope:
+  material_family: "rocksalt high-entropy oxides"
+  claim_boundary: "screening_workflow_only"
+  wet_experiment: false
+
+primary_endpoint:
+  label_target:
+    - "phase_outcome=single_phase"
+    - "synthesis_success=success"
+  metrics:
+    - "precision@20"
+    - "precision@50"
+    - "enrichment_factor@20"
+    - "enrichment_factor@50"
+    - "recall@k"
+  confidence_interval: "bootstrap"
+  fixed_before_experiment: true
+
+splits:
+  random_held_out:
+    enabled: true
+    seed: 20260513
+    notes: "For sanity only; not the sole reported split."
+  temporal:
+    enabled: true
+    train_year_max: 2020
+    test_year_min: 2021
+  composition_family:
+    enabled: true
+    rule: "hold out families sharing <= 3 cation elements with training positives"
+
+candidate_pool:
+  first_stage: "rocksalt-only"
+  current_size: 100
+  next_pilot_size: 1000
+  forbidden_use: "Do not rank candidates by CHGNet absolute energy across compositions."
+
+baselines:
+  - name: "random_plus_rules"
+    required: true
+  - name: "oxidation_radius_electroneutrality_rules"
+    required: true
+  - name: "magpie_random_forest_or_xgboost"
+    required: true
+  - name: "chgnet_only"
+    required: true
+  - name: "mp_oqmd_aflow_similarity"
+    required: true
+
+reporting_gate:
+  same_candidate_pool_for_all_baselines: true
+  same_split_for_all_baselines: true
+  same_metrics_for_all_baselines: true
+  forbidden_wording:
+    - "discovered"
+    - "confirmed"
+    - "experimentally validated"
+    - "synthesized new HEO"
+  allowed_wording:
+    - "screened"
+    - "prioritized"
+    - "predicted"
+    - "candidate list"
+    - "workflow benchmark"

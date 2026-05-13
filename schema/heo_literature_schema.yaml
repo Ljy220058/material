@@ -1,0 +1,115 @@
+schema_version: "0.1"
+scope:
+  material_family: "high-entropy oxides"
+  first_stage_prototype: "rocksalt"
+  record_granularity: "paper-material-synthesis-condition"
+
+required_for_curated:
+  - paper.paper_id
+  - paper.title
+  - paper.year
+  - material.material_id
+  - material.reported_formula
+  - material.cation_site_elements
+  - material.anion
+  - material.num_cation_elements
+  - material.prototype
+  - characterization.xrd_available
+  - characterization.rietveld_refinement_flag
+  - characterization.eds_mapping_available
+  - characterization.xps_available
+  - characterization.raman_available
+  - characterization.evidence_strength_score
+  - labels.phase_outcome
+  - labels.synthesis_success
+  - labels.stability_context
+  - evidence.evidence_id
+  - evidence.human_verified
+  - agent_metadata.needs_human_review
+
+paper:
+  paper_id: {type: string, nullable: false}
+  doi: {type: string, nullable: true}
+  title: {type: string, nullable: false}
+  authors: {type: array, items: string, nullable: false}
+  journal: {type: string, nullable: true}
+  year: {type: integer, nullable: false}
+  url: {type: string, nullable: true}
+  open_access_status:
+    type: enum
+    values: [open, closed, unknown]
+    nullable: true
+  license: {type: string, nullable: true}
+
+material:
+  material_id: {type: string, nullable: false}
+  reported_formula: {type: string, nullable: false}
+  normalized_formula: {type: string, nullable: true}
+  cation_site_elements: {type: array, items: string, nullable: false}
+  anion: {type: string, nullable: false}
+  num_cation_elements: {type: integer, nullable: false}
+  composition_vector: {type: object, nullable: true}
+  prototype:
+    type: enum
+    values: [rocksalt, fluorite, other, unknown]
+    nullable: false
+  duplicate_group_id: {type: string, nullable: true}
+
+synthesis:
+  condition_id: {type: string, nullable: false}
+  condition_notes: {type: string, nullable: true}
+  synthesis_method: {type: string, nullable: true}
+  precursors: {type: array, items: string, nullable: true}
+  calcination_temperature_c: {type: number, nullable: true}
+  calcination_time_h: {type: number, nullable: true}
+  sintering_temperature_c: {type: number, nullable: true}
+  sintering_time_h: {type: number, nullable: true}
+  atmosphere: {type: string, nullable: true}
+  cooling_rate: {type: string, nullable: true}
+  post_treatment: {type: string, nullable: true}
+
+characterization:
+  xrd_available: {type: boolean, nullable: false}
+  xrd_phase_assignment: {type: string, nullable: true}
+  rietveld_refinement_flag: {type: boolean, nullable: false}
+  eds_mapping_available: {type: boolean, nullable: false}
+  xps_available: {type: boolean, nullable: false}
+  raman_available: {type: boolean, nullable: false}
+  evidence_strength_score:
+    type: integer
+    min: 0
+    max: 4
+    nullable: false
+
+labels:
+  phase_outcome:
+    type: enum
+    values: [single_phase, multi_phase, unknown]
+    nullable: false
+  synthesis_success:
+    type: enum
+    values: [success, failed, unclear]
+    nullable: false
+  stability_context:
+    type: enum
+    values: [stable_reported, metastable, not_discussed]
+    nullable: false
+
+evidence:
+  evidence_id: {type: string, nullable: false}
+  source_section: {type: string, nullable: true}
+  source_table: {type: string, nullable: true}
+  source_figure: {type: string, nullable: true}
+  page_number: {type: integer, nullable: true}
+  quoted_text_short: {type: string, nullable: true}
+  human_verified: {type: boolean, nullable: false}
+  verifier_id: {type: string, nullable: true}
+  adjudication_notes: {type: string, nullable: true}
+
+agent_metadata:
+  llm_model: {type: string, nullable: true}
+  prompt_template_id: {type: string, nullable: true}
+  extraction_date: {type: string, nullable: true}
+  confidence: {type: number, min: 0, max: 1, nullable: true}
+  needs_human_review: {type: boolean, nullable: false}
+  raw_output_hash: {type: string, nullable: true}
